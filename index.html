@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stopwatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Stopwatch</h1>
+
+    <section class="display-area" aria-live="polite">
+      <div id="time" class="time">00:00:00.00</div>
+      <div class="controls">
+        <button id="startPause" class="btn primary">Start</button>
+        <button id="lapBtn" class="btn" disabled>Lap</button>
+        <button id="resetBtn" class="btn danger" disabled>Reset</button>
+      </div>
+    </section>
+
+    <section class="laps">
+      <h2>Laps</h2>
+      <ol id="lapsList" class="laps-list"></ol>
+    </section>
+
+    <footer class="credits">Press Start to begin — records lap times</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
